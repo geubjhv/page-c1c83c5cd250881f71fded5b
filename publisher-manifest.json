@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "40451f147a764bd258e9094c",
+  "owner": "geubjhv",
+  "repo": "page-c1c83c5cd250881f71fded5b",
+  "title": "白嫖(Fly)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c1c83c5cd250881f71fded5b",
+      "a": "白嫖(Fly)",
+      "b": "2027官方最新地址导航",
+      "entity": "白嫖(Fly)",
+      "brand": "白嫖(Fly)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "1df57fd5420189082bb83eb20cbd656844ee24c93645f0d74e508c66b5ccf5c8",
+      "content": {
+        "primary_entity": "白嫖(Fly)",
+        "keyword1": "白嫖(Fly)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择订阅客户端，Windows、macOS、Android、iOS 与路由器各有适配方案。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选定套餐后按客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，即刻连接",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版、团队版三档订阅，月付与年付可选，设备同时在线数与流量规格逐级提升。基础版适合个人轻量使用，旗舰版增加 IPLC 专线游戏加速与优先工单，团队版面向多设备协作与定制路由需求。购买后按客户端文档配置订阅即可。",
+          "AI_FEATURES_INTRO": "从流量、设备数量与订阅周期三个角度比较套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，旗舰版每月 300GB、5 台设备，团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "个人使用选基础版，多设备与流媒体需求选旗舰版，团队协作与高带宽选团队版。",
+          "AI_FEATURE_TEXT_3": "三档均支持年付，按年付为 ¥150、¥350、¥850，适合长期使用。",
+          "AI_FEATURE_TITLE_1": "流量与设备",
+          "AI_FEATURE_TITLE_2": "按需选档",
+          "AI_FEATURE_TITLE_3": "周期可选",
+          "AI_GUIDE_INTRO": "选服务、看适配、配置订阅，三步完成。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "白嫖(Fly)提供基础版、旗舰版与团队版三档订阅，覆盖不同流量与设备数量需求，月付、年付可选。可先确认设备与用量，再匹配套餐并完成订阅配置。",
+          "AI_HERO_SUBTITLE": "三档订阅，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同流量",
+          "AI_HIGHLIGHT_2": "月付年付灵活可选",
+          "AI_HIGHLIGHT_3": "多客户端订阅配置",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量、同时在线设备数量与预算，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认所用系统与客户端，查看套餐是否满足设备数量与带宽要求。",
+          "AI_STEP_TEXT_3": "购买后依照所选客户端的配置文档导入订阅，完成节点与连接设置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "白嫖(Fly)订阅套餐",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版主要差在哪里？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、3 台设备，适合轻量使用；旗舰版每月 300GB 流量、5 台设备，并含 IPLC 专线用于游戏加速和原生流媒体解锁。",
+          "AI_FAQ_QUESTION_2": "套餐支持多少台设备同时在线？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版 5 台，团队版 20 台。超出数量时其他设备需要等待释放或升级套餐。",
+          "AI_FAQ_QUESTION_3": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_3": "基础版月付 ¥15，年付 ¥150；旗舰版月付 ¥35，年付 ¥350；团队版月付 ¥85，年付 ¥850。年付相当于少付两个月费用。",
+          "AI_FAQ_QUESTION_4": "如何在常用设备上导入订阅？",
+          "AI_FAQ_ANSWER_4": "先在设备上安装对应的客户端，再复制订阅链接或订阅文件导入，按客户端文档完成配置。不同系统界面略有差异。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量、20 台设备，含 VIP 高带宽节点、企业定制路由和专属客户经理，适合多人协作或设备较多的团队。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "yktmz.cn",
+    "host": "yktmz.cn"
+  },
+  "file_hashes": {
+    "index.html": "6cc4e2e12e030c7160419638e1eb5db70b7d8dd890b2c8f1679a44385d7a9664",
+    "sitemap.xml": "03fada1b6485980193020e2c2bfd11c144d6fae5f962c719cca87757d8c65655",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5566de25ebf672636e1a43383c0e677d00e1e513d986bede410a1d8594863db4",
+    "robots.txt": "5d383fa4d64bfe43b0be0b77903d29ef398bcb78de270deaa4402fa41d9c6402",
+    "8162f89e2084e21c63cb988a1b3e3340.txt": "0a2e77c6c3d00851e8f68114cb7f8c6f6cf80f18c5bcb42eb4dae9b8a8a6483c"
+  },
+  "revision": "adae2a289d4d5ea71761a25fbadb5e060510c354ad1e11eabd0376a47fe02214"
+}
